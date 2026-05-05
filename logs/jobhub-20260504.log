@@ -1,0 +1,33 @@
+2026-05-04 16:48:03.913 +07:00 [FTL] [jobhubcqrs, version=1-0-0-0, culture=neutral, publickeytoken=null]  Unhandled exception
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at System.Diagnostics.DiagnosticSource.Write[T](String name, T value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in T:\University\ProjectCV\JobHubCQRS\Program.cs:line 19
+2026-05-04 16:48:03.943 +07:00 [INF] [jobhubcqrs, version=1-0-0-0, culture=neutral, publickeytoken=null]  Shut down Product API complete 
+2026-05-04 16:48:48.436 +07:00 [FTL] [jobhubcqrs, version=1-0-0-0, culture=neutral, publickeytoken=null]  Unhandled exception
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at System.Diagnostics.DiagnosticSource.Write[T](String name, T value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in T:\University\ProjectCV\JobHubCQRS\Program.cs:line 19
+2026-05-04 16:48:48.466 +07:00 [INF] [jobhubcqrs, version=1-0-0-0, culture=neutral, publickeytoken=null]  Shut down Product API complete 
+2026-05-04 16:49:01.487 +07:00 [FTL] [jobhubcqrs, version=1-0-0-0, culture=neutral, publickeytoken=null]  Unhandled exception
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at System.Diagnostics.DiagnosticSource.Write[T](String name, T value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in T:\University\ProjectCV\JobHubCQRS\Program.cs:line 19
+2026-05-04 16:49:01.515 +07:00 [INF] [jobhubcqrs, version=1-0-0-0, culture=neutral, publickeytoken=null]  Shut down Product API complete 
